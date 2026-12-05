@@ -92,3 +92,7 @@ Explore and understand codebases or research projects without making changes. Re
 1. Fork the repository.
 2. Create a feature branch.
 3. Submit a Pull Request.
+
+## Repository maintenance
+
+A [pinned merge-conflict observer](.github/merge-conflict-observer-adoption-20261202.md) checks this fork's PR and base state through read-only GitHub permissions. Its source-only maintenance scope and qualification limits are recorded separately from the extension workflows.
